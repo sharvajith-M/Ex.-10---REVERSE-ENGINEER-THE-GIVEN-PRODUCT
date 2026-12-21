@@ -29,8 +29,11 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="1041" height="701" alt="image" src="https://github.com/user-attachments/assets/602f8e6b-84f0-447e-803e-bc3560b5bd9c" />
+
 
 ### Output:
+<img width="1047" height="572" alt="image" src="https://github.com/user-attachments/assets/1ad29c56-4a86-4737-8b09-a5ebcbc9ab3b" />
 
 
 ### Name: Sharvajith M
